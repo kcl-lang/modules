@@ -1,5 +1,5 @@
 [package]
-name = "rabbitmq_crds"
+name = "rabbitmq"
 edition = "v0.13.0"
 version = "0.2.0"
 
