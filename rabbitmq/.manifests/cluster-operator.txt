@@ -1,0 +1,2 @@
+./crd/rabbitmq.com_rabbitmqclusters.yaml
+./v1beta1/rabbitmqclusters.k
